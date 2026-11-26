@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blockchain-iq-langchain"
+version = "0.1.0"
+description = "LangChain tools for the Blockchain IQ x402 pay-per-call crypto data API (no account, no API key; USDC on Base)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "langchain-core>=1.0",
+    "requests>=2.31",
+    "eth-account>=0.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["blockchain_iq_langchain*"]

@@ -1,0 +1,15 @@
+{
+  "resource": "brief",
+  "amount_usd": 0.01,
+  "amount_atomic": 10000,
+  "network": "eip155:8453",
+  "payer": "0x12c6fd78e61B5022449c88b89817DC9185Df2ed6",
+  "pay_to": "0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e",
+  "tx_hash": "0x493c6eb53a69d688cfd7a63543dcc66e7a58535edfe659755fa01fb8c7b0c21d",
+  "basescan": "https://basescan.org/tx/0x493c6eb53a69d688cfd7a63543dcc66e7a58535edfe659755fa01fb8c7b0c21d",
+  "block": 62577490,
+  "block_time_utc": "2026-11-26T15:11:13+00:00",
+  "settlement": "transferWithAuthorization (EIP-3009), submitted by facilitator 0xe74817f4cdc15844314812b2271276e64e890fae, receipt status 1",
+  "balance_after_usdc": 0.065871,
+  "note": "Paid retry HTTP read timed out after 30s, but the facilitator had already settled on-chain; balance dropped 0.075871 -> 0.065871 USDC and the Transfer log was verified. No 200 response body was received, so no data excerpt exists."
+}
